@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap');
+body { margin: 0; font: 15px/1.5 system-ui, sans-serif; color: #1f2147;
+  background: linear-gradient(160deg, #eef2ff, #fdf2f8 55%, #ecfeff); min-height: 100vh; }
+main { max-width: 1000px; margin: auto; padding: 20px; }
+h1 { background: linear-gradient(90deg, #4f46e5, #db2777); color: #fff; padding: 16px 20px; border-radius: 12px; }
+h2 { color: #4338ca; border-left: 6px solid #db2777; padding-left: 10px; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.stats div { padding: 14px; border-radius: 12px; color: #fff; }
+.stats div:nth-child(1) { background: #4f46e5; }
+.stats div:nth-child(2) { background: #0f766e; }
+.stats div:nth-child(3) { background: #c2410c; }
+.stats div:nth-child(4) { background: #be185d; }
+.stats strong { display: block; font-size: 1.6rem; }
+
+.scroll { overflow-x: auto; background: #fff; border-radius: 10px; box-shadow: 0 4px 14px #4f46e522; }
+table { border-collapse: collapse; width: 100%; white-space: nowrap; }
+th, td { border: 1px solid #e0e7ff; padding: 7px 9px; text-align: left; }
+thead th { background: #4338ca; color: #fff; }
+tbody tr:hover { background: #f5f3ff; }
+td.BOOKED { background: #fbbf24; color: #1f2147; }
+td.CHECKED_IN { background: #15803d; color: #fff; }
+td.CHECKED_OUT { background: #cbd5e1; }
+
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px;
+  background: #fff; padding: 16px; border-radius: 12px; border-top: 5px solid #4f46e5; box-shadow: 0 4px 14px #4f46e522; }
+input, select { display: block; width: 100%; box-sizing: border-box; padding: 8px; border: 1px solid #a5b4fc; border-radius: 6px; font: inherit; }
+input:focus, select:focus { outline: 3px solid #f9a8d4; }
+.search { max-width: 360px; margin-bottom: 10px; }
+button { padding: 8px 14px; margin-right: 4px; cursor: pointer; border: 0; border-radius: 6px; background: #4f46e5; color: #fff; font: inherit; }
+button:hover { background: #be185d; }
+
+li { margin-bottom: 8px; }
+.invoice { background: #fff; border: 3px solid #db2777; border-radius: 12px; padding: 18px; margin-top: 16px; }
+@media print { main > *:not(.invoice), .invoice button { display: none; } }
+
+/* Elegant theme */
+body { background: #f8f4ec; color: #1c2438; }
+h1, h2, figcaption strong, .stats strong { font-family: 'Playfair Display', Georgia, serif; }
+h1 { background: none; padding: 0; margin: 0; font-size: 2.4rem; }
+h2 { color: #1c2438; border-color: #b8924a; }
+.hero { min-height: 260px; display: flex; flex-direction: column; justify-content: flex-end; padding: 24px; margin-bottom: 16px;
+  border-radius: 14px; color: #fff; background: url('/hotel.jpg') center/cover, url('/hotel.svg') center/cover, #1c2438; text-shadow: 0 2px 8px #000c; }
+.hero p { margin: 4px 0 0; color: #f0d9a8; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 16px 0; }
+.gallery figure { margin: 0; height: 170px; display: flex; align-items: flex-end; border-radius: 12px; overflow: hidden; border: 1px solid #b8924a; }
+.gallery .standard { background: url('/standard.jpg') center/cover, linear-gradient(140deg, #8a9a8b, #3f5147); }
+.gallery .deluxe { background: url('/deluxe.jpg') center/cover, linear-gradient(140deg, #a9825a, #5a3d2b); }
+.gallery .suite { background: url('/suite.jpg') center/cover, linear-gradient(140deg, #4a5a86, #1c2438); }
+figcaption { width: 100%; padding: 10px 14px; background: #1c2438cc; color: #f8f4ec; }
+figcaption strong { display: block; font-size: 1.3rem; color: #f0d9a8; }
+.stats div:nth-child(n) { background: #1c2438; border-bottom: 4px solid #b8924a; }
+thead th { background: #1c2438; color: #f0d9a8; }
+th, td { border-color: #e8dfcd; }
+tbody tr:hover { background: #fbf6ea; }
+form { border-top-color: #b8924a; }
+input, select { border-color: #cdbd98; }
+input:focus, select:focus { outline-color: #b8924a; }
+.scroll, form { box-shadow: 0 6px 20px #1c243818; }
+button { background: #1c2438; color: #f0d9a8; }
+button:hover { background: #8a6a2f; color: #fff; }
+.invoice { border-color: #b8924a; }

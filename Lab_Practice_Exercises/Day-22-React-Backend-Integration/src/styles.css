@@ -1,0 +1,6 @@
+body{font:17px/1.6 system-ui;color:#183c4c;background:#f1f6f8;margin:5vw auto;width:min(90%,850px)}
+article,form{background:white;border-radius:14px;padding:18px;margin:16px 0}
+button,input,select,a{font:inherit;border:1px solid #adc6d1;border-radius:7px;padding:8px;margin:5px;max-width:90%}
+button{background:#086258;color:white;cursor:pointer}
+a{display:inline-block;color:#086258}
+label{display:block}

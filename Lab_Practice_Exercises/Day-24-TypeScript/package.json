@@ -1,0 +1,11 @@
+{
+  "name": "campus-ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc --strict --target es2022 --module commonjs --outDir dist student.ts",
+    "start": "npm run build && node dist/student.js"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}

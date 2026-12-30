@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "Campus lab",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST students",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8081/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\":\"Asha\",\"email\":\"asha@example.org\",\"department\":\"CSE\",\"marks\":84}"
+        }
+      }
+    },
+    {
+      "name": "GET students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8081/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET students by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8081/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PUT students by ID",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8081/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\":\"Asha\",\"email\":\"asha@example.org\",\"department\":\"CSE\",\"marks\":84}"
+        }
+      }
+    },
+    {
+      "name": "DELETE students by ID",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8081/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    }
+  ]
+}

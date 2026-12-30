@@ -1,0 +1,10 @@
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+body{background:#eff5fa;color:#123654;font:16px/1.55 system-ui}
+main{max-width:960px;margin:4vh auto;padding:20px;background:white;border-radius:16px}
+button,input,select,a{margin:6px;padding:10px;font:inherit;border-radius:5px;border:1px solid #b7c7d3}
+button{background:#104976;color:white;cursor:pointer}
+button:disabled{opacity:.55}
+a{display:inline-block;color:#12476b}
+.top{font-weight:bold}
+mat-sidenav-container{min-height:320px}
+mat-sidenav-content{padding:16px}

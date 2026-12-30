@@ -1,0 +1,227 @@
+{
+  "info": {
+    "name": "Campus lab",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "POST students",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\":\"Asha\",\"email\":\"asha@example.org\",\"department\":\"CSE\",\"marks\":84}"
+        }
+      }
+    },
+    {
+      "name": "GET students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET students by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PUT students by ID",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\":\"Asha\",\"email\":\"asha@example.org\",\"department\":\"CSE\",\"marks\":84}"
+        }
+      }
+    },
+    {
+      "name": "DELETE students by ID",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POST courses",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/courses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Networks\"}"
+        }
+      }
+    },
+    {
+      "name": "GET courses",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/courses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET courses by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/courses/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PUT courses by ID",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/courses/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Networks\"}"
+        }
+      }
+    },
+    {
+      "name": "DELETE courses by ID",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/courses/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "POST marks",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/marks",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentId\":1,\"score\":84}"
+        }
+      }
+    },
+    {
+      "name": "GET marks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/marks",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "GET marks by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/marks/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PUT marks by ID",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/marks/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentId\":1,\"score\":84}"
+        }
+      }
+    },
+    {
+      "name": "DELETE marks by ID",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/marks/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    }
+  ]
+}
